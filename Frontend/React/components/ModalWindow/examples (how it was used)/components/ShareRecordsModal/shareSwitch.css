@@ -1,0 +1,53 @@
+.share-switch-large {
+  min-width: 50px;
+  height: 30px;
+  line-height: 30px;
+  border-radius: 15px;
+}
+
+.share-switch-large .ant-switch-handle {
+  width: 26px;
+  height: 26px;
+  position: absolute;
+  top: 2px;
+  inset-inline-start: 2px;
+  transition: all 0.2s ease-in-out;
+}
+.share-switch-large .ant-switch-handle::before {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  inset-inline-end: 0;
+  inset-inline-start: 0;
+  background-color: rgb(255, 255, 255);
+  border-radius: 50%;
+  box-shadow: rgba(0, 35, 11, 0.2) 0px 2px 4px 0px;
+  transition: all 0.2s ease-in-out;
+  content: "";
+}
+.share-switch-large.ant-switch-checked .ant-switch-handle {
+  inset-inline-start: calc(100% - 28px);
+}
+
+.share-switch-large.ant-switch-checked {
+  background-color: #3c9f8a;
+}
+
+.share-switch-large.ant-switch-checked:hover {
+  background-color: #0eb491 !important;
+}
+
+.share-switch-large.ant-switch-checked .ant-switch-inner {
+  padding-inline-start: 14px;
+  padding-inline-end: 40px;
+}
+
+.share-switch-large.ant-switch-checked .ant-switch-inner .ant-switch-inner-checked {
+  margin-inline-start: 0;
+  margin-inline-end: 0;
+}
+
+.share-switch-large.ant-switch-checked .ant-switch-inner .ant-switch-inner-unchecked {
+  margin-inline-start: calc(100% - 36px + 54px);
+  margin-inline-end: calc(-100% + 36px - 54px);
+}

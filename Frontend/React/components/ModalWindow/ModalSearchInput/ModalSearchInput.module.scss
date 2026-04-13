@@ -1,0 +1,23 @@
+.searchInput {
+  border-radius: 12px;
+  background: #eef0f0 !important;
+  border: transparent;
+  height: 48px;
+}
+
+.searchInput .ant-input {
+  padding-left: 10px !important;
+  font-family: Gabarito, sans-serif !important;
+  font-size: 17px !important;
+  font-weight: 700 !important;
+  line-height: 27px !important;
+  letter-spacing: -0.02em !important;
+  text-align: left !important;
+  color: #303630 !important;
+}
+
+.searchInput:hover,
+.searchInput:focus,
+.searchInput:active {
+  background: #eef0f0;
+}

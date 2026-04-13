@@ -1,0 +1,105 @@
+.alert {
+  margin-top: 20px;
+  padding: 16px;
+  border: 1px solid #E6E6E6;
+  border-radius: 12px;
+  background: #FFFFFF;
+  gap: 16px;
+  align-items: center;
+
+  :global(.ant-alert-message) {
+    margin-bottom: 0;
+    font-family: Gabarito;
+    font-size: 14px;
+    font-weight: 400 !important;
+    line-height: 19px;
+    letter-spacing: -0.1px;
+    color: #7E7E82 !important;
+    text-align: left;
+  }
+
+  :global(.ant-alert-description) {
+    max-height: 19px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-family: Gabarito;
+    font-size: 14px;
+    font-weight: 400 !important;
+    line-height: 19px;
+    letter-spacing: -0.1px;
+    color: #000000 !important;
+    text-align: left;
+  }
+
+  :global(.ant-btn) {
+    width: 58px;
+    height: 32px;
+    border-radius: 8px;
+    gap: 8px;
+    border: 1px solid #3C9F8A;
+    font-family: Gabarito;
+    font-weight: 700;
+    font-size: 14px;
+    line-height: 18.9px;
+    letter-spacing: 0.3px;
+    color: #3C9F8A;
+  }
+}
+
+.inputWrapperLang {
+  position: relative;
+  margin-bottom: 16px;
+  padding-left: 16px;
+  background-image: url('../../assets/images/icons/arrowDownBlack.svg');
+  background-repeat: no-repeat;
+  background-position: top 30px right 16px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 14px;
+}
+
+.languageSelectWrapper {
+  display: flex;
+  align-items: center;
+  width: 90%;
+  text-align: start;
+  height: 68px;
+  overflow: auto;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  padding: 25px 0 0 0;
+  box-sizing: border-box;
+  outline: none;
+  background: rgba(255, 255, 255, 0.14);
+  font-family: Gabarito;
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 27px;
+  letter-spacing: -2%;
+  color: #121212;
+}
+
+.languageSelect {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100%;
+  margin-right: 7px;
+}
+
+.inputLabel {
+  position: absolute;
+  top: 20px;
+  left: 16px;
+  transform: translateY(-50%);
+  pointer-events: none;
+  transition: all 0.3s ease;
+  font-family: Gabarito;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 19px;
+  letter-spacing: -0.1px;
+  color: #7E7E82;
+}

@@ -1,0 +1,53 @@
+.modalItemUserName {
+  width: 100%;
+  height: 54px;
+  margin-left: 10px;
+  padding: 15px 0;
+  border-bottom: 0.5px solid rgba(198, 198, 200, 0.5);
+  font-family: Gabarito, sans-serif;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 23px;
+  letter-spacing: -0.416px;
+  text-align: left;
+  color: #000000;
+}
+
+.modalItemAvatarWrap {
+  width: 40px;
+  height: 54px;
+  padding: 10px 0;
+}
+
+.modalItem {
+  position: relative;
+  cursor: pointer;
+
+  &:hover {
+    background-color: #f0f0f0;
+  }
+
+  &.active {
+    background-color: #3c9f8a1f;
+
+    &:before {
+      content: ' ';
+      width: 21px;
+      height: 15px;
+      background-image: url('../../../../assets/images/icons/langCheckIcon.svg');
+      background-repeat: no-repeat;
+      background-position: center;
+      position: absolute;
+      top: 20px;
+      right: 12px;
+    }
+  }
+
+}
+
+.disabledItem {
+  background-color: #e0e0e0 !important;
+  color: #999;
+  cursor: not-allowed;
+  pointer-events: none;
+}

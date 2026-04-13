@@ -1,0 +1,81 @@
+import React from 'react';
+import { Button } from 'antd';
+import { CurrencyList, bUnitsList } from '../../network/services';
+import { connect } from 'react-redux';
+import { modules } from '../pho-api';
+
+const { get } = modules.api;
+
+type PropTypes = {
+	dispatch: Function,
+  response: Object
+}
+
+class ExBut extends React.Component<PropTypes> {
+    props: PropTypes;
+
+    constructor(props){
+        super(props);
+        this.state = {
+          clicked: false
+        };
+        this.onClick = this.onClick.bind(this);
+    }
+
+    componentWillMount(){
+      const { dispatch } = this.props;
+
+      dispatch(
+        get({
+          location: CurrencyList,
+          params: {
+            onStart: ( initialPayload ) => console.log('onStart result', initialPayload),
+            onSuccess: ( result ) => console.log('onSuccess result', result),
+            onFailure: ( error ) => console.log('onFailure result', error),
+            onFinish: ( hasSucceeded ) => console.log('onFinish result', hasSucceeded)
+          }
+        })
+      );
+    }
+
+    onClick(e) {
+      const { dispatch } = this.props;
+      // let clicked = !this.state.clicked;
+
+      dispatch(
+        get({
+          location: bUnitsList,
+          params: {
+						//data: { clicked },
+            onStart: ( initialPayload ) => console.log('onStart result', initialPayload),
+						onSuccess: ( result ) => {
+              this.setState(prev => {
+            			return {
+                    data: result.data,
+                    clicked: !prev.clicked,
+                  }
+          		});
+              console.log('onSuccess result', result);
+            },
+            onFailure: ( error ) => console.log('onFailure result', error),
+            onFinish: ( hasSucceeded ) => console.log('onFinish result', hasSucceeded)
+          }
+        })
+      );
+    }
+
+    render(){
+        const { response } = this.props;
+        const { data = {} } = response;
+        const statusText = (typeof data.status != 'undefined') ? data.status+' '+data.statusText : 'empty';
+        const elementsCount = (typeof data.data != 'undefined') ? data.data.list.length : 0;
+
+        return <Button type="primary" onClick={this.onClick}>Test API {statusText} {elementsCount}</Button>
+    };
+}
+
+const mapStateToProps = (state) => ({
+    response: state.apiReducer,
+});
+
+export default connect(mapStateToProps)(ExBut);

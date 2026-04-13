@@ -1,0 +1,52 @@
+.profileUserName {
+  width: 100%;
+  height: 54px;
+  margin-left: 10px;
+  padding: 15px 0;
+  border-bottom: 0.5px solid #C6C6C8;
+  font-family: Gabarito, sans-serif;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 23px;
+  letter-spacing: -0.416px;
+  text-align: left;
+  color: #000000;
+}
+
+.profileAvatarWrap {
+  width: 40px;
+  height: 54px;
+  padding: 10px 0;
+}
+
+.profileUnblockedButtonWrap {
+  width: 100px;
+  height: 54px;
+  padding: 10px 0;
+  border-bottom: 1px solid #C6C6C8;
+}
+
+.profileBlockedItemButton {
+  width: 100px;
+  height: 30px;
+  text-align: left;
+  font-family: Gabarito, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 22.88px;
+  letter-spacing: -0.416px;
+  cursor: pointer;
+  transition: all 0.2s;
+  border-radius: 12px;
+  border: none;
+
+  &_unblock {
+    background-color: #3C9F8A1F !important;
+    color: #3C9F8A !important;
+  }
+
+  &_block {
+    background-color: #D5545421 !important;
+    color: #D55454 !important;
+  }
+}

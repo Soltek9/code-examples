@@ -1,0 +1,46 @@
+.container {
+  width: 100%;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+
+  .segmented {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0 0 0;
+    padding: 3px 2px 3px 2px;
+    background-color: #f1f2f5;
+  }
+
+  .segmentedItem {
+    flex: 1;
+    display: inline-flex;
+    padding: 0 2px;
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    justify-content: center;
+    font-family: Gabarito, sans-serif;
+    color: #7D847C;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 19px;
+    letter-spacing: 0.2px;
+    text-align: center;
+
+    white-space: normal;
+    /* This good solution for some languages, for example Finnish. But not for all */
+    word-break: break-word;
+    overflow-wrap: anywhere;
+
+    ::hover {
+      background-color: #ffffff !important;
+    }
+  }
+
+  .segmentedItemSelected {
+    color: #000000;
+  }
+}

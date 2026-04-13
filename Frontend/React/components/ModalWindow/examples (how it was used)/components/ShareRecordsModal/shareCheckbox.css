@@ -1,0 +1,60 @@
+.share-records-languages .ant-checkbox-wrapper {
+  width: 100%;
+  height: 35px;
+  padding: 4px 14px;
+  margin: 0 10px;
+  border-radius: 8px;
+  gap: 16px;
+  font-family: Gabarito;
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 27px;
+  letter-spacing: -2%;
+  color: #121212;
+}
+
+.share-records-languages .ant-checkbox {
+  background-color: #EAFFF6;
+  border-color: #E6E6E6;
+  border-radius: 0;
+  border: 1px solid #E6E6E6;
+}
+
+/*.share-records-languages .ant-checkbox-indeterminate {
+  background-color: #3c9f8a;
+  border-color: #3c9f8a;
+}*/
+
+.share-records-languages .ant-checkbox-indeterminate .ant-checkbox-inner::after {
+  background-color: #3C9F8A !important;
+}
+
+.share-records-languages .ant-checkbox .ant-checkbox-inner {
+  background-color: #3C9F8A1F;
+  border-radius: 0;
+}
+
+.share-records-languages .ant-checkbox-wrapper-checked {
+  color: #3C9F8A;
+  background-color: #3C9F8A1F;
+  border-color: #227D6B;
+}
+
+.share-records-languages .ant-checkbox-checked {
+  background-color: #227D6B;
+}
+
+.share-records-languages .ant-checkbox-checked .ant-checkbox-inner {
+  background-color: #227D6B !important;
+  border-color: #227D6B !important;
+}
+
+.share-records-languages .ant-checkbox-wrapper:hover .ant-checkbox-inner,
+.share-records-languages .ant-checkbox:hover .ant-checkbox-inner {
+  background-color: #227D6B;
+  border-color: #227D6B;
+}
+
+.share-records-languages .ant-checkbox-input:focus + .ant-checkbox-inner {
+  border-color: #227D6B !important;
+}
